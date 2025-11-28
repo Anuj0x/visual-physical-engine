@@ -163,32 +163,3 @@ The pendent in your render engine is called the owner of the body, and a pointer
 The pointer VPEWorld::m_body always points the latest body created, or a body that was picked with the debug panel option "pick body".
 
 The simulation is advanced by dt seconds calling tick(dt). See how the debug panel works for more options.
-
-# The Debug Panel
-
-physicsexample.cpp contains code that uses Nuklear to create two debug panels, for plan rigid body simulation and body constraints. The rigid body panel lets you monitor and change many values of the simulation. This is done simply by changing the respective member variables of the VPEWorld instance.
-
-In debug mode, the simulation pauses and can be stepped through manually. This can be mixed with debugging and setting breakpoints, and outputting values.
-
-# Screenshots and Videos
-
-[![Video](https://img.youtube.com/vi/OXzVGFwC8dI/0.jpg)](https://www.youtube.com/watch?v=OXzVGFwC8dI "")
-
-Video
-
-
-![](screenshot1.png "")
-Random objects falling from above.
-
-![](screenshot2.png "Pyramid.")
-Pyramid.
-
-![](screenshot3.png "")
-Destroying the pyramid.
-
-![](screenshot4.png "")
-Arbitrarily high stack.
-
-
-## Links
--	https://github.com/hlavacs/ViennaVulkanEngine
